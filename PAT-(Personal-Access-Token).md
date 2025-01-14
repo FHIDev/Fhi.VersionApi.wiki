@@ -4,6 +4,8 @@ A valid PAT is required for Fhi.VersionApi to get access to Azure DevOps Fhi. Cu
 
 ![image](https://github.com/user-attachments/assets/b4e0738c-1bff-4bff-a152-0d7883f4ab90)
 
+This type of PATs can be time extended without regenerating.
+
 This PAT is used by Fhi.VersionApi here:
 
 ![image](https://github.com/user-attachments/assets/729f6a91-9ab2-4472-950d-b9993936e04f)
